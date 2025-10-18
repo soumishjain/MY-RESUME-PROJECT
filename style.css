@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background: rgb(243, 240, 240);
+}
+
+.nav{
+    width: 100%;
+    background: rgba(2, 2, 23, 0.893);
+    color: rgb(255, 255, 255);
+    height: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.nav h1{
+    font-weight: 900;
+    font-size: 80px;
+}
+.nav p{
+    font-style: italic;
+    font-weight: 100;
+    font-size: 15px;
+}
+.workarea{
+    width: 80%;
+    display: flex;
+    margin-left: 10%;
+    margin-right: 10%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.about{
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    width: 100%;
+    height: 200px;
+    padding: 20px;
+    gap: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.about h2{
+    font-size: 30px;
+}
+.ed{
+    background-color: rgba(89, 181, 251, 0.442);
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    gap: 10px;
+}
+.ed h2{
+    font-size: 30px;
+}
+.clg{
+    background: white;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    width: 60%;
+    justify-content: center;
+}
+.school{
+     background: white;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    width: 60%;
+    justify-content: center;
+}
+.skills{
+    background: rgb(242, 246, 198);
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.skillset{
+    gap: 10px;
+    width: 60%;
+}
+.skills h2{
+    font-size: 30px;
+}
+.s1,.s2,.s3,.s4{
+    background: white;
+    margin-top: 10px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.projects{
+    background: rgb(222, 201, 252);
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    height: 230px;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.projects h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.p1,.p2,.p3{
+    background: white;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    font-style: italic;
+    width: 60%;
+}
+.projectset{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.contact{
+    background-color: rgb(216, 252, 216);
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 230px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.contact h2{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.c1,.c2,.c3{
+    background: white;
+    width: 60%;
+    margin-top: 10px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.foot{
+    width: 100%;
+    background: rgba(2, 2, 23, 0.893);
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 100;
+    font-size: 13px;
+}
+
+
+
+
+
